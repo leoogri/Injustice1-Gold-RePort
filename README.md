@@ -7,7 +7,7 @@ This is a unified launcher and online server hub for **Injustice: Gods Among Us 
 ### Features
 * **All-in-one menu:** Launch the PS Vita, PS3, or Xbox 360/PC editions from a single app.
 * **True 60 FPS:** Includes **2018**, **Light**, **Recommended**, and **Ultra** presets so it runs smoothly on older phones (Snapdragon 660/845, Helio, Exynos, or Huawei P30 Lite/Normal/Pro with Kirin) as well as modern flagships, with no Google Play Services required.
-* **Halo-style online lobbies:** Live server browser showing real-time ping for 1v1 matches or King of the Hill.
+* **Custom online lobbies:** Live server browser showing real-time ping for 1v1 matches or King of the Hill.
 * **Real console support:** If you own a physical PS3, PS Vita, or Xbox 360, just change your network DNS to join the same lobbies without touching your discs or losing your save data.
 
 ### Online Rules
@@ -16,3 +16,4 @@ This is a unified launcher and online server hub for **Injustice: Gods Among Us 
 
 ### Project Status
 * Repository initialized from mobile to reserve the project. Source code for the launcher and compiled builds will be uploaded once I get my PC ready.
+* 
